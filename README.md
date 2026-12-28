@@ -145,3 +145,19 @@ MIT licence (see `LICENSE`). Built on [Lightkurve](https://lightkurve.github.io/
 [Astropy](https://www.astropy.org/), [batman](https://lkreidberg.github.io/batman/docs/html/index.html)
 and [wotan](https://github.com/hippke/wotan). This work uses data from the Kepler and TESS missions,
 obtained from MAST at the Space Telescope Science Institute.
+## Additional Project Work
+
+This repository contains my work on the Exoplanet Transit Detection winter project.
+
+### Targets analysed
+- **Kepler-10 b:** Benchmark exoplanet used to test transit detection and characterisation methods.
+- **TrES-2 b:** Additional target analysed using Kepler photometric observations.
+
+### Methods
+- Light-curve cleaning and detrending
+- Box Least Squares (BLS) period search
+- Transit modelling and planetary radius estimation
+- Injection-recovery experiments to evaluate detection completeness
+
+### AI assistance
+AI tools were used for debugging assistance, understanding methods, and improving documentation. The analysis, interpretation, and verification of results were carried out as part of my project work.
